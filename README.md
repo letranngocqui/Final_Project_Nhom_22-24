@@ -20,7 +20,7 @@ Dữ liệu modeling: 3.480 tin (train 2.784 / test 696, split 80/20, `random_st
 - Chi tiết diễn giải: `reports/model_findings.md`, `reports/business_interpretation.md`, `reports/modeling_report_section.md`.
 
 ## 2. Demo
-- Ứng dụng Streamlit: **<DÁN LINK DEMO ĐÃ DEPLOY VÀO ĐÂY>**
+- Ứng dụng Streamlit: https://finalprojectnhom22-24-pt3zcgpme7xfusmf3cy6cd.streamlit.app/
 - Chạy cục bộ: `streamlit run app.py`
 - Ảnh demo dự phòng: `reports/figures/01_demo_streamlit_app.png`, `02_demo_streamlit_app.png`
 
